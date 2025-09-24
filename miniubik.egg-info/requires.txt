@@ -1,0 +1,4 @@
+jax>=0.4
+jaxlib>=0.4
+numpy>=1.22
+matplotlib>=3.7

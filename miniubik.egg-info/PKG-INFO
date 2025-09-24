@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: miniubik
+Version: 0.1.0
+Summary: Toy CMOS digital twin + Poisson likelihood + MAP (JAX)
+Project-URL: Homepage, https://github.com/warren19932021/miniubik-toy
+Requires-Python: >=3.9
+Requires-Dist: jax>=0.4
+Requires-Dist: jaxlib>=0.4
+Requires-Dist: numpy>=1.22
+Requires-Dist: matplotlib>=3.7
